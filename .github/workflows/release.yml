@@ -62,10 +62,10 @@ jobs:
             ## ShigureAI ${{ steps.version.outputs.version }}
             
             ### 变更
-            - 代码重构
+            - 学生信息目前已与schaledb同步
 
             ### 问题修复
-            - 修复勾选“联动学生”导致特殊喜好丢失的问题
+            - 修复80好感档位缺失的问题
 
             ### 文件说明
             - `ShigureAI_${{ steps.version.outputs.version }}.exe`: 主程序可执行文件
