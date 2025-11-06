@@ -1,0 +1,2491 @@
+{
+  "5000": {
+    "id": 5000,
+    "name": "波浪猫枕头",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aK",
+        "ap",
+        "Bo",
+        "cP",
+        "fT",
+        "Gv",
+        "gb"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5001": {
+    "id": 5001,
+    "name": "佩洛洛健腹轮",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aj",
+        "ap",
+        "Be",
+        "BI",
+        "CY",
+        "Eu",
+        "eD",
+        "en",
+        "Gj",
+        "hb"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5002": {
+    "id": 5002,
+    "name": "埃帕蓝牙耳机",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aL",
+        "aQ",
+        "Bw",
+        "dw",
+        "Hr",
+        "HS"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5003": {
+    "id": 5003,
+    "name": "无法实现的爱恋\n~正因为是不被世间容许的爱，才更令人流连忘返~",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "BB",
+        "aq",
+        "Bj",
+        "Bu",
+        "CZ",
+        "eP",
+        "FS",
+        "Gl",
+        "He",
+        "HF",
+        "Hh"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5004": {
+    "id": 5004,
+    "name": "游戏杂志《HIT GIRLS》",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "BB",
+        "aR",
+        "bA",
+        "BS",
+        "eB",
+        "Fz"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5005": {
+    "id": 5005,
+    "name": "樱桃唇彩",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "Bb",
+        "ar",
+        "BQ",
+        "FG",
+        "GA",
+        "Gk",
+        "GP",
+        "Gp",
+        "go",
+        "HO"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5006": {
+    "id": 5006,
+    "name": "让皮肤更加白皙透亮的护肤霜",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "Bb",
+        "aS",
+        "Bz",
+        "Du",
+        "eR",
+        "Hz"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5007": {
+    "id": 5007,
+    "name": "迷彩伪装用粉底液3件套",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "Bb",
+        "as",
+        "BY",
+        "Df",
+        "el",
+        "Gi"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5008": {
+    "id": 5008,
+    "name": "高级曲奇礼盒套装",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aJ",
+        "ao",
+        "By",
+        "bE",
+        "ce",
+        "EM",
+        "fX",
+        "fY",
+        "fZ",
+        "Gg",
+        "gY",
+        "Hd",
+        "HN"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5009": {
+    "id": 5009,
+    "name": "《枪、可爱、青春》",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "BB",
+        "aT",
+        "bB",
+        "De",
+        "DL",
+        "ek",
+        "Hi"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5010": {
+    "id": 5010,
+    "name": "天体望远镜",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "al",
+        "at",
+        "ba",
+        "bG",
+        "dZ",
+        "gf",
+        "gi"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5011": {
+    "id": 5011,
+    "name": "Game Girl Color复刻版",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aL",
+        "aR",
+        "BW",
+        "cG",
+        "Gb",
+        "HL",
+        "Hl"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5012": {
+    "id": 5012,
+    "name": "MX-野外战口粮 C型 甜品风味",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aJ",
+        "as",
+        "Cz",
+        "Gi"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5013": {
+    "id": 5013,
+    "name": "抹茶味弹珠汽水",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aJ",
+        "aP"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5014": {
+    "id": 5014,
+    "name": "果冻抱枕",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aK",
+        "aU",
+        "bD",
+        "Bv"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5015": {
+    "id": 5015,
+    "name": "跳跃侦探兔\n~由大雾引发的温泉滑倒事件~",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "BB",
+        "au",
+        "bd",
+        "Bu",
+        "fC",
+        "HU"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5016": {
+    "id": 5016,
+    "name": "健身圈",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aj",
+        "aR",
+        "BJ",
+        "Ei",
+        "Gh",
+        "gp"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5017": {
+    "id": 5017,
+    "name": "藏宝图",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "ak",
+        "aV",
+        "Bf",
+        "cb",
+        "ci",
+        "cl",
+        "Ds",
+        "eQ",
+        "eq",
+        "FH",
+        "Gi"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5018": {
+    "id": 5018,
+    "name": "装扮用圈圈眼镜",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "al",
+        "av",
+        "BH",
+        "BN",
+        "cf",
+        "gZ"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5019": {
+    "id": 5019,
+    "name": "世界上最没用的机器",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "ak",
+        "aW",
+        "BF",
+        "BV",
+        "cA",
+        "Ev",
+        "fB",
+        "fg"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5020": {
+    "id": 5020,
+    "name": "蝴蝶结玩具熊",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "al",
+        "aw",
+        "BR",
+        "Bs",
+        "Cy",
+        "cg",
+        "co",
+        "Dd",
+        "Di",
+        "DK",
+        "GO",
+        "Gv",
+        "GW",
+        "Hs"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5021": {
+    "id": 5021,
+    "name": "电影预售票",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aM",
+        "aX",
+        "Br",
+        "fB",
+        "HV"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5022": {
+    "id": 5022,
+    "name": "绘画颜料30色套装",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "al",
+        "ax",
+        "bc",
+        "gg",
+        "Hq",
+        "HR"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5023": {
+    "id": 5023,
+    "name": "古典诗集",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "BB",
+        "aY",
+        "cL",
+        "eT",
+        "Gm",
+        "gc",
+        "Hf",
+        "HG"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5024": {
+    "id": 5024,
+    "name": "可爱的餐具套装",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "am",
+        "ay",
+        "BK",
+        "Dj",
+        "eg",
+        "Gc",
+        "Gs",
+        "GT",
+        "gF"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5025": {
+    "id": 5025,
+    "name": "益智魔方",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "al",
+        "aZ",
+        "BP",
+        "BX",
+        "Ec",
+        "eB"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5026": {
+    "id": 5026,
+    "name": "大型蛋糕",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aJ",
+        "az",
+        "BT",
+        "cH",
+        "ER",
+        "fX",
+        "fY",
+        "fZ",
+        "Hd"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5027": {
+    "id": 5027,
+    "name": "高档自助餐招待券",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aM",
+        "az",
+        "BL",
+        "cM",
+        "fh",
+        "HA"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5028": {
+    "id": 5028,
+    "name": "食虫植物盆栽",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aN",
+        "av",
+        "DD"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5029": {
+    "id": 5029,
+    "name": "看似昂贵的贪婪之坛",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "ak",
+        "av",
+        "BO",
+        "cn",
+        "fg",
+        "Gd"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5030": {
+    "id": 5030,
+    "name": "发条音乐盒",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "ak",
+        "aQ",
+        "ck",
+        "Ew",
+        "eh",
+        "ff"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5031": {
+    "id": 5031,
+    "name": "刺绣手绢",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "an",
+        "BA",
+        "BE",
+        "bf",
+        "cF",
+        "cK",
+        "DF",
+        "DT",
+        "EM",
+        "eg",
+        "em",
+        "Gt",
+        "gl",
+        "gM",
+        "Hg",
+        "HH"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5032": {
+    "id": 5032,
+    "name": "百科全书",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "BB",
+        "Ba",
+        "DJ",
+        "ei",
+        "FE"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5033": {
+    "id": 5033,
+    "name": "营养补充剂",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "aO",
+        "Ba",
+        "bF",
+        "cj",
+        "DU",
+        "EP",
+        "fC",
+        "Gr",
+        "GS",
+        "Gu",
+        "GV",
+        "gk"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5034": {
+    "id": 5034,
+    "name": "夏日泳圈",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "DV",
+        "CX",
+        "Cx"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftQuality",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5100": {
+    "id": 5100,
+    "name": "蕾丝枕头",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "aK",
+        "Bf",
+        "de",
+        "Di",
+        "dj",
+        "Ds",
+        "dF",
+        "EI",
+        "Ej",
+        "ek",
+        "eL",
+        "fT",
+        "ft",
+        "Gi",
+        "GJ",
+        "gb",
+        "gC",
+        "gc",
+        "gD",
+        "HN",
+        "Hn"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5101": {
+    "id": 5101,
+    "name": "街头混混系列第1本",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "BB",
+        "Ez",
+        "eA",
+        "eQ",
+        "eq",
+        "FC",
+        "Fc",
+        "FT",
+        "Ft",
+        "Ge",
+        "GF",
+        "gE",
+        "gH",
+        "HB",
+        "Hb",
+        "Hi",
+        "HJ",
+        "HU",
+        "Hu",
+        "hc",
+        "hD"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5102": {
+    "id": 5102,
+    "name": "莎姆艾菈【Beyond】",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "Bb",
+        "Be",
+        "dC",
+        "BF",
+        "dD",
+        "cA",
+        "dd",
+        "cH",
+        "DY",
+        "bD",
+        "dn",
+        "EN",
+        "En",
+        "eP",
+        "ep",
+        "FG",
+        "Fg",
+        "GA",
+        "Ga",
+        "GP",
+        "Gp",
+        "ge",
+        "gh",
+        "HO",
+        "Ho",
+        "Hr",
+        "HS",
+        "HV",
+        "Hv"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5103": {
+    "id": 5103,
+    "name": "高级蛋形工艺品",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "ak",
+        "Bf",
+        "de",
+        "Dc",
+        "dq",
+        "cL",
+        "do",
+        "CY",
+        "dc",
+        "cl",
+        "dA",
+        "bb",
+        "da",
+        "Ds",
+        "dF",
+        "EE",
+        "Ef",
+        "Ew",
+        "EX",
+        "eh",
+        "eI",
+        "fE",
+        "fe",
+        "fg",
+        "fH",
+        "Gd",
+        "GE",
+        "ga",
+        "gB",
+        "Hq",
+        "HR"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5104": {
+    "id": 5104,
+    "name": "千层酥咖啡厅的正宗芭菲",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "aJ",
+        "BL",
+        "Dw",
+        "cF",
+        "dH",
+        "BQ",
+        "Dx",
+        "dW",
+        "dX",
+        "Ed",
+        "EF",
+        "EO",
+        "Eo",
+        "ET",
+        "Et",
+        "ER",
+        "Er",
+        "eE",
+        "ee",
+        "FF",
+        "Ff",
+        "fD",
+        "fd",
+        "fh",
+        "fI",
+        "fX",
+        "fx",
+        "fY",
+        "fy",
+        "fZ",
+        "fz",
+        "Gg",
+        "GH",
+        "Gl",
+        "GM",
+        "Gu",
+        "GV",
+        "gl",
+        "gM",
+        "gY",
+        "gy",
+        "Hd",
+        "HE",
+        "HM",
+        "Hm"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5105": {
+    "id": 5105,
+    "name": "A-Book Rare",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "aL",
+        "De",
+        "dK",
+        "BP",
+        "ds",
+        "Bq",
+        "dh",
+        "bA",
+        "dB",
+        "ba",
+        "dR",
+        "DL",
+        "DZ",
+        "dZ",
+        "EB",
+        "eC",
+        "ec",
+        "FH",
+        "Fh",
+        "Fy",
+        "FZ",
+        "Fz",
+        "fA",
+        "ff",
+        "fG",
+        "Gf",
+        "GG",
+        "Gz",
+        "gA",
+        "gf",
+        "gi",
+        "gn",
+        "gO"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5106": {
+    "id": 5106,
+    "name": "时髦梳子",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "an",
+        "Bj",
+        "dp",
+        "Cy",
+        "Dz",
+        "co",
+        "dr",
+        "DF",
+        "dk",
+        "CZ",
+        "dQ",
+        "DK",
+        "dS",
+        "ED",
+        "Ee",
+        "eB",
+        "eb",
+        "eg",
+        "eH",
+        "em",
+        "eN",
+        "eR",
+        "er",
+        "FP",
+        "FR",
+        "GA",
+        "Ga",
+        "Gk",
+        "GL",
+        "GO",
+        "Go",
+        "Gv",
+        "GW",
+        "gg",
+        "gj",
+        "go",
+        "gP",
+        "Hf",
+        "HG",
+        "Hg",
+        "HH",
+        "HK",
+        "Hk",
+        "Hs",
+        "HT",
+        "Hz",
+        "hA"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5107": {
+    "id": 5107,
+    "name": "营养满分综合维他命果冻",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "aO",
+        "BP",
+        "ds",
+        "BY",
+        "dI",
+        "Cz",
+        "di",
+        "cf",
+        "dm",
+        "cP",
+        "dN",
+        "bc",
+        "df",
+        "bD",
+        "dn",
+        "Eh",
+        "EJ",
+        "EP",
+        "Ep",
+        "ES",
+        "Es",
+        "ei",
+        "eJ",
+        "el",
+        "eM",
+        "FI",
+        "Fi",
+        "fC",
+        "fc",
+        "gk",
+        "gL",
+        "gp",
+        "gQ"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5108": {
+    "id": 5108,
+    "name": "最高级枫树盆栽",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "aN",
+        "Bo",
+        "dP",
+        "Ey",
+        "EZ",
+        "Gs",
+        "GT",
+        "He",
+        "HF",
+        "HW",
+        "Hw"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5109": {
+    "id": 5109,
+    "name": "针线套装",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "am",
+        "cg",
+        "dg",
+        "DD",
+        "dE",
+        "Br",
+        "dM",
+        "BX",
+        "dG",
+        "dz",
+        "Eb",
+        "EA",
+        "EC",
+        "eD",
+        "ed",
+        "eS",
+        "es",
+        "eT",
+        "et",
+        "FS",
+        "Fs",
+        "Gc",
+        "GD",
+        "Gt",
+        "GU",
+        "gF",
+        "gI",
+        "HA",
+        "Ha",
+        "Hh",
+        "HI"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5110": {
+    "id": 5110,
+    "name": "音乐演奏会门票",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "aM",
+        "BE",
+        "db",
+        "BR",
+        "dO",
+        "EM",
+        "Em",
+        "Ex",
+        "EY",
+        "fB",
+        "fb"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5111": {
+    "id": 5111,
+    "name": "一天三次哑铃套装",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "aj",
+        "Ei",
+        "EK",
+        "Eu",
+        "EV",
+        "eD",
+        "ed",
+        "en",
+        "eO",
+        "FE",
+        "Fe",
+        "Gh",
+        "GI",
+        "Gr",
+        "GS",
+        "hb",
+        "hC"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5112": {
+    "id": 5112,
+    "name": "桌游《人生》",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "K",
+        "Dv",
+        "BC",
+        "al",
+        "BS",
+        "DX",
+        "Bv",
+        "dJ",
+        "cG",
+        "dl",
+        "DJ",
+        "Dy",
+        "BW",
+        "dL",
+        "EQ",
+        "Eq",
+        "Ev",
+        "EW",
+        "eB",
+        "eb",
+        "FD",
+        "Fd",
+        "fD",
+        "fd",
+        "fS",
+        "fs",
+        "Gb",
+        "GC",
+        "Gm",
+        "GN",
+        "gG",
+        "gJ",
+        "gZ",
+        "gz",
+        "HL",
+        "Hl"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "CraftQuality",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5996": {
+    "id": 5996,
+    "name": "清新的花束",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "BC",
+        "Bc",
+        "ew"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5997": {
+    "id": 5997,
+    "name": "美丽花束",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "BC",
+        "Bc",
+        "ew"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "5999": {
+    "id": 5999,
+    "name": "闪烁的花束",
+    "rarity": "SSR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Favor"
+      ],
+      "Tags": [
+        "BC",
+        "Bc"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "Craftable",
+      "Desc",
+      "ExpValue",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Name",
+      "Quality",
+      "Rarity",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  },
+  "100008": {
+    "id": 100008,
+    "name": "礼物选择盒",
+    "rarity": "SR",
+    "extracted_tag_fields": {
+      "Category": [
+        "Consumable"
+      ],
+      "Tags": [
+        "DW"
+      ],
+      "StageDrop": [
+        false,
+        false,
+        false
+      ],
+      "ConsumeType": [
+        "Choice"
+      ]
+    },
+    "raw_keys": [
+      "Category",
+      "ConsumeType",
+      "Craftable",
+      "Desc",
+      "Icon",
+      "Id",
+      "IsReleased",
+      "Items",
+      "Name",
+      "Quality",
+      "Rarity",
+      "ShiftingCraftRecipe",
+      "Shop",
+      "StageDrop",
+      "Tags"
+    ]
+  }
+}

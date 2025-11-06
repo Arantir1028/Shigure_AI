@@ -233,3 +233,27 @@ class VersionManager:
             return -1
         else:
             return 0
+
+    # 新增：无对话框的简化检查与下载
+    def get_latest_tag(self):
+        api_urls = [
+            "https://api.github.com/repos/Arantir1028/ShigureAI/releases/latest",
+            "https://ghfast.top/https://api.github.com/repos/Arantir1028/ShigureAI/releases/latest",
+            "https://mirror.ghproxy.com/https://api.github.com/repos/Arantir1028/ShigureAI/releases/latest"
+        ]
+        for api_url in api_urls:
+            try:
+                response = requests.get(api_url, timeout=10)
+                if response.status_code == 200:
+                    data = response.json()
+                    return data.get('tag_name')
+            except Exception:
+                continue
+        return None
+
+    def download_latest_to(self, latest_tag, dest_path):
+        urls = self.get_download_urls(latest_tag)
+        # 临时创建一个假label避免空引用
+        if self.update_status_label is None:
+            self.update_status_label = QLabel("")
+        return self.download_with_fallback(urls, dest_path)

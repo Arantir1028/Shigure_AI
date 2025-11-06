@@ -13,6 +13,7 @@ class GiftConfigDialog(QDialog):
         self.parent = parent
         self.level40_gifts = set()
         self.level60_gifts = set()
+        self.level80_gifts = set()
         self.level180_gifts = set()
         self.level240_gifts = set()
 
@@ -20,12 +21,18 @@ class GiftConfigDialog(QDialog):
             config = parent.student_configs[current_config]
             self.level40_gifts = set(config.get('level40_gifts', set()))
             self.level60_gifts = set(config.get('level60_gifts', set()))
+            self.level80_gifts = set(config.get('level80_gifts', set()))
             self.level180_gifts = set(config.get('level180_gifts', set()))
             self.level240_gifts = set(config.get('level240_gifts', set()))
 
-            conflicts = self.level40_gifts & self.level60_gifts
+            # 确保 40/60/80 互斥
+            conflicts = (self.level40_gifts & self.level60_gifts) | (self.level40_gifts & self.level80_gifts)
             if conflicts:
                 self.level60_gifts -= conflicts
+                self.level80_gifts -= conflicts
+            conflicts = self.level60_gifts & self.level80_gifts
+            if conflicts:
+                self.level80_gifts -= conflicts
 
             conflicts = self.level180_gifts & self.level240_gifts
             if conflicts:
@@ -53,6 +60,12 @@ class GiftConfigDialog(QDialog):
         self.list60 = self.create_gift_tab(20, self.level60_gifts)
         group60_layout.addWidget(self.list60)
         gold_layout.addWidget(group60)
+
+        group80 = QGroupBox("80好感")
+        group80_layout = QVBoxLayout(group80)
+        self.list80 = self.create_gift_tab(20, self.level80_gifts)
+        group80_layout.addWidget(self.list80)
+        gold_layout.addWidget(group80)
         tabs.addTab(gold_tab, "金礼物")
 
         purple_tab = QWidget()
@@ -73,6 +86,7 @@ class GiftConfigDialog(QDialog):
 
         self.list40.itemChanged.connect(self.on_gift_selection_changed)
         self.list60.itemChanged.connect(self.on_gift_selection_changed)
+        self.list80.itemChanged.connect(self.on_gift_selection_changed)
         self.list180.itemChanged.connect(self.on_gift_selection_changed)
         self.list240.itemChanged.connect(self.on_gift_selection_changed)
 
@@ -122,6 +136,12 @@ class GiftConfigDialog(QDialog):
                         other_item.setCheckState(Qt.Unchecked)
                         self.level60_gifts.discard(gift_id)
                         break
+                for i in range(self.list80.count()):
+                    other_item = self.list80.item(i)
+                    if other_item.data(Qt.UserRole) == gift_id:
+                        other_item.setCheckState(Qt.Unchecked)
+                        self.level80_gifts.discard(gift_id)
+                        break
             else:
                 self.level40_gifts.discard(gift_id)
 
@@ -134,8 +154,32 @@ class GiftConfigDialog(QDialog):
                         other_item.setCheckState(Qt.Unchecked)
                         self.level40_gifts.discard(gift_id)
                         break
+                for i in range(self.list80.count()):
+                    other_item = self.list80.item(i)
+                    if other_item.data(Qt.UserRole) == gift_id:
+                        other_item.setCheckState(Qt.Unchecked)
+                        self.level80_gifts.discard(gift_id)
+                        break
             else:
                 self.level60_gifts.discard(gift_id)
+
+        elif sender == self.list80:
+            if item.checkState() == Qt.Checked:
+                self.level80_gifts.add(gift_id)
+                for i in range(self.list40.count()):
+                    other_item = self.list40.item(i)
+                    if other_item.data(Qt.UserRole) == gift_id:
+                        other_item.setCheckState(Qt.Unchecked)
+                        self.level40_gifts.discard(gift_id)
+                        break
+                for i in range(self.list60.count()):
+                    other_item = self.list60.item(i)
+                    if other_item.data(Qt.UserRole) == gift_id:
+                        other_item.setCheckState(Qt.Unchecked)
+                        self.level60_gifts.discard(gift_id)
+                        break
+            else:
+                self.level80_gifts.discard(gift_id)
 
         elif sender == self.list180:
             if item.checkState() == Qt.Checked:
@@ -162,4 +206,4 @@ class GiftConfigDialog(QDialog):
                 self.level240_gifts.discard(gift_id)
 
     def get_selected_gifts(self):
-        return self.level40_gifts, self.level60_gifts, self.level180_gifts, self.level240_gifts
+        return self.level40_gifts, self.level60_gifts, self.level80_gifts, self.level180_gifts, self.level240_gifts

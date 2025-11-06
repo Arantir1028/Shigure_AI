@@ -22,7 +22,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          pip install -r ShigureAI-desktop/requirements.txt
 
       - name: Install Nuitka dependencies
         run: |
@@ -34,7 +34,7 @@ jobs:
           $cachePath = "$env:LOCALAPPDATA\Nuitka\Nuitka\Cache\Downloads\depends\x86_64"
           Write-Host "Creating cache directory at $cachePath"
           New-Item -ItemType Directory -Force -Path $cachePath | Out-Null
-          Copy-Item "tools\depends22_x64.zip" "$cachePath\depends22_x64.zip" -Force
+          Copy-Item "ShigureAI-desktop\tools\depends22_x64.zip" "$cachePath\depends22_x64.zip" -Force
           Write-Host "✅ depends22_x64.zip placed successfully"
 
       - name: Install MinGW
@@ -43,10 +43,12 @@ jobs:
             echo "C:\ProgramData\chocolatey\lib\mingw\tools\install\mingw64\bin" >> $env:GITHUB_PATH
 
       - name: Run Nuitka build script
+        working-directory: ./ShigureAI-desktop
         run: python build.py
 
       - name: Read version from version.py
         id: version
+        working-directory: ./ShigureAI-desktop
         run: |
           $version = python -c "from version import __version__; print(__version__)"
           echo "version=$version" >> $env:GITHUB_OUTPUT
@@ -68,6 +70,6 @@ jobs:
             ### 文件说明
             - `ShigureAI_${{ steps.version.outputs.version }}.exe`: 主程序可执行文件
           files: |
-            ShigureAI_${{ steps.version.outputs.version }}.exe
+            ShigureAI-desktop/ShigureAI_${{ steps.version.outputs.version }}.exe
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

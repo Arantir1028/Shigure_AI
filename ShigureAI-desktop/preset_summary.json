@@ -1,0 +1,1057 @@
+[
+  {
+    "student_id": 10000,
+    "name": "爱露",
+    "favor_item_tags": [
+      "ak",
+      "aV"
+    ],
+    "favor_item_unique_tags": [
+      "BD"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5017,
+        "name": "藏宝图",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5019,
+        "name": "世界上最没用的机器",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5029,
+        "name": "看似昂贵的贪婪之坛",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5030,
+        "name": "发条音乐盒",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5103,
+        "name": "高级蛋形工艺品",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10001,
+    "name": "艾米",
+    "favor_item_tags": [
+      "ak",
+      "aQ"
+    ],
+    "favor_item_unique_tags": [
+      "Bd"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5002,
+        "name": "埃帕蓝牙耳机",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5017,
+        "name": "藏宝图",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5019,
+        "name": "世界上最没用的机器",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5029,
+        "name": "看似昂贵的贪婪之坛",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5030,
+        "name": "发条音乐盒",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5103,
+        "name": "高级蛋形工艺品",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10002,
+    "name": "晴奈",
+    "favor_item_tags": [
+      "BA"
+    ],
+    "favor_item_unique_tags": [
+      "BE",
+      "db"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5031,
+        "name": "刺绣手绢",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5110,
+        "name": "音乐演奏会门票",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  },
+  {
+    "student_id": 10003,
+    "name": "日富美",
+    "favor_item_tags": [
+      "ap"
+    ],
+    "favor_item_unique_tags": [
+      "Be",
+      "dC"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5000,
+        "name": "波浪猫枕头",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5001,
+        "name": "佩洛洛健腹轮",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5102,
+        "name": "莎姆艾菈【Beyond】",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  },
+  {
+    "student_id": 10004,
+    "name": "日奈",
+    "favor_item_tags": [
+      "aW"
+    ],
+    "favor_item_unique_tags": [
+      "BF",
+      "dD"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5019,
+        "name": "世界上最没用的机器",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5102,
+        "name": "莎姆艾菈【Beyond】",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  },
+  {
+    "student_id": 10005,
+    "name": "星野",
+    "favor_item_tags": [
+      "aV"
+    ],
+    "favor_item_unique_tags": [
+      "Bf",
+      "de"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5017,
+        "name": "藏宝图",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5100,
+        "name": "蕾丝枕头",
+        "rarity": "SSR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5103,
+        "name": "高级蛋形工艺品",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  },
+  {
+    "student_id": 10006,
+    "name": "伊织",
+    "favor_item_tags": [
+      "aJ",
+      "as"
+    ],
+    "favor_item_unique_tags": [
+      "BG"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5007,
+        "name": "迷彩伪装用粉底液3件套",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5008,
+        "name": "高级曲奇礼盒套装",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5012,
+        "name": "MX-野外战口粮 C型 甜品风味",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5013,
+        "name": "抹茶味弹珠汽水",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5026,
+        "name": "大型蛋糕",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5104,
+        "name": "千层酥咖啡厅的正宗芭菲",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10007,
+    "name": "真纪",
+    "favor_item_tags": [
+      "al",
+      "ax"
+    ],
+    "favor_item_unique_tags": [
+      "Bg"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5010,
+        "name": "天体望远镜",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5018,
+        "name": "装扮用圈圈眼镜",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5020,
+        "name": "蝴蝶结玩具熊",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5022,
+        "name": "绘画颜料30色套装",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5025,
+        "name": "益智魔方",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5112,
+        "name": "桌游《人生》",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10008,
+    "name": "妮露",
+    "favor_item_tags": [
+      "al"
+    ],
+    "favor_item_unique_tags": [
+      "BH"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5010,
+        "name": "天体望远镜",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5018,
+        "name": "装扮用圈圈眼镜",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5020,
+        "name": "蝴蝶结玩具熊",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5022,
+        "name": "绘画颜料30色套装",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5025,
+        "name": "益智魔方",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5112,
+        "name": "桌游《人生》",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10009,
+    "name": "泉",
+    "favor_item_tags": [
+      "aJ",
+      "aP"
+    ],
+    "favor_item_unique_tags": [
+      "Bh"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5008,
+        "name": "高级曲奇礼盒套装",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5012,
+        "name": "MX-野外战口粮 C型 甜品风味",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5013,
+        "name": "抹茶味弹珠汽水",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5026,
+        "name": "大型蛋糕",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5104,
+        "name": "千层酥咖啡厅的正宗芭菲",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10010,
+    "name": "白子",
+    "favor_item_tags": [
+      "aj"
+    ],
+    "favor_item_unique_tags": [
+      "BI"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5001,
+        "name": "佩洛洛健腹轮",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5016,
+        "name": "健身圈",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5111,
+        "name": "一天三次哑铃套装",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10011,
+    "name": "瞬",
+    "favor_item_tags": [
+      "Bb",
+      "aS"
+    ],
+    "favor_item_unique_tags": [
+      "Bi"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5005,
+        "name": "樱桃唇彩",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5006,
+        "name": "让皮肤更加白皙透亮的护肤霜",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5007,
+        "name": "迷彩伪装用粉底液3件套",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5102,
+        "name": "莎姆艾菈【Beyond】",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10012,
+    "name": "堇",
+    "favor_item_tags": [
+      "aj"
+    ],
+    "favor_item_unique_tags": [
+      "BJ"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5001,
+        "name": "佩洛洛健腹轮",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5016,
+        "name": "健身圈",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5111,
+        "name": "一天三次哑铃套装",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10013,
+    "name": "鹤城",
+    "favor_item_tags": [
+      "aq"
+    ],
+    "favor_item_unique_tags": [
+      "Bj",
+      "dp"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5003,
+        "name": "无法实现的爱恋\n~正因为是不被世间容许的爱，才更令人流连忘返~",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5106,
+        "name": "时髦梳子",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  },
+  {
+    "student_id": 10014,
+    "name": "泉奈",
+    "favor_item_tags": [
+      "an"
+    ],
+    "favor_item_unique_tags": [
+      "bf"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5031,
+        "name": "刺绣手绢",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5106,
+        "name": "时髦梳子",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10015,
+    "name": "爱丽丝",
+    "favor_item_tags": [
+      "aR"
+    ],
+    "favor_item_unique_tags": [
+      "BS",
+      "DX"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5004,
+        "name": "游戏杂志《HIT GIRLS》",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5011,
+        "name": "Game Girl Color复刻版",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5016,
+        "name": "健身圈",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5112,
+        "name": "桌游《人生》",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  },
+  {
+    "student_id": 10016,
+    "name": "绿",
+    "favor_item_tags": [
+      "aU"
+    ],
+    "favor_item_unique_tags": [
+      "Bv",
+      "dJ"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5014,
+        "name": "果冻抱枕",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5112,
+        "name": "桌游《人生》",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  },
+  {
+    "student_id": 10017,
+    "name": "切里诺",
+    "favor_item_tags": [
+      "ak",
+      "av"
+    ],
+    "favor_item_unique_tags": [
+      "BT"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5017,
+        "name": "藏宝图",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5018,
+        "name": "装扮用圈圈眼镜",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5019,
+        "name": "世界上最没用的机器",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5026,
+        "name": "大型蛋糕",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5028,
+        "name": "食虫植物盆栽",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5029,
+        "name": "看似昂贵的贪婪之坛",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5030,
+        "name": "发条音乐盒",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5103,
+        "name": "高级蛋形工艺品",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10018,
+    "name": "柚子",
+    "favor_item_tags": [
+      "aL",
+      "aR"
+    ],
+    "favor_item_unique_tags": [
+      "bg"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5002,
+        "name": "埃帕蓝牙耳机",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5004,
+        "name": "游戏杂志《HIT GIRLS》",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5011,
+        "name": "Game Girl Color复刻版",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5016,
+        "name": "健身圈",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5105,
+        "name": "A-Book Rare",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10019,
+    "name": "梓",
+    "favor_item_tags": [
+      "an",
+      "ap",
+      "aw"
+    ],
+    "favor_item_unique_tags": [
+      "Bs"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5000,
+        "name": "波浪猫枕头",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5001,
+        "name": "佩洛洛健腹轮",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5020,
+        "name": "蝴蝶结玩具熊",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5031,
+        "name": "刺绣手绢",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5106,
+        "name": "时髦梳子",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10020,
+    "name": "小春",
+    "favor_item_tags": [
+      "Bb",
+      "aq",
+      "ar"
+    ],
+    "favor_item_unique_tags": [
+      "Bu"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5003,
+        "name": "无法实现的爱恋\n~正因为是不被世间容许的爱，才更令人流连忘返~",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5005,
+        "name": "樱桃唇彩",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5006,
+        "name": "让皮肤更加白皙透亮的护肤霜",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5007,
+        "name": "迷彩伪装用粉底液3件套",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5015,
+        "name": "跳跃侦探兔\n~由大雾引发的温泉滑倒事件~",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5102,
+        "name": "莎姆艾菈【Beyond】",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10021,
+    "name": "梓（泳装）",
+    "favor_item_tags": [
+      "CX",
+      "Cx",
+      "ap",
+      "aw"
+    ],
+    "favor_item_unique_tags": [
+      "Cy",
+      "Dz"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5000,
+        "name": "波浪猫枕头",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5001,
+        "name": "佩洛洛健腹轮",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5020,
+        "name": "蝴蝶结玩具熊",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5034,
+        "name": "夏日泳圈",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5106,
+        "name": "时髦梳子",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  },
+  {
+    "student_id": 10022,
+    "name": "日奈（泳装）",
+    "favor_item_tags": [
+      "CX",
+      "Cx",
+      "aW"
+    ],
+    "favor_item_unique_tags": [
+      "cA",
+      "dd"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5019,
+        "name": "世界上最没用的机器",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5034,
+        "name": "夏日泳圈",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5102,
+        "name": "莎姆艾菈【Beyond】",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  },
+  {
+    "student_id": 10023,
+    "name": "伊织（泳装）",
+    "favor_item_tags": [
+      "CX",
+      "Cx",
+      "aJ",
+      "as"
+    ],
+    "favor_item_unique_tags": [
+      "ca"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5007,
+        "name": "迷彩伪装用粉底液3件套",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5008,
+        "name": "高级曲奇礼盒套装",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5012,
+        "name": "MX-野外战口粮 C型 甜品风味",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5013,
+        "name": "抹茶味弹珠汽水",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5026,
+        "name": "大型蛋糕",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5034,
+        "name": "夏日泳圈",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5104,
+        "name": "千层酥咖啡厅的正宗芭菲",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 13006,
+    "name": "睦月",
+    "favor_item_tags": [
+      "al",
+      "av"
+    ],
+    "favor_item_unique_tags": [
+      "BN"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5010,
+        "name": "天体望远镜",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5018,
+        "name": "装扮用圈圈眼镜",
+        "rarity": "SR",
+        "preference_score": 3
+      },
+      {
+        "item_id": 5020,
+        "name": "蝴蝶结玩具熊",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5022,
+        "name": "绘画颜料30色套装",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5025,
+        "name": "益智魔方",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5028,
+        "name": "食虫植物盆栽",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5029,
+        "name": "看似昂贵的贪婪之坛",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5112,
+        "name": "桌游《人生》",
+        "rarity": "SSR",
+        "preference_score": 1
+      }
+    ]
+  },
+  {
+    "student_id": 10074,
+    "name": "花子（泳装）",
+    "favor_item_tags": [
+      "CX",
+      "Cx",
+      "Bb",
+      "BA",
+      "aS"
+    ],
+    "favor_item_unique_tags": [
+      "eR",
+      "er"
+    ],
+    "preferred_gifts": [
+      {
+        "item_id": 5005,
+        "name": "樱桃唇彩",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5006,
+        "name": "让皮肤更加白皙透亮的护肤霜",
+        "rarity": "SR",
+        "preference_score": 3
+      },
+      {
+        "item_id": 5007,
+        "name": "迷彩伪装用粉底液3件套",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5031,
+        "name": "刺绣手绢",
+        "rarity": "SR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5034,
+        "name": "夏日泳圈",
+        "rarity": "SR",
+        "preference_score": 2
+      },
+      {
+        "item_id": 5102,
+        "name": "莎姆艾菈【Beyond】",
+        "rarity": "SSR",
+        "preference_score": 1
+      },
+      {
+        "item_id": 5106,
+        "name": "时髦梳子",
+        "rarity": "SSR",
+        "preference_score": 2
+      }
+    ]
+  }
+]
